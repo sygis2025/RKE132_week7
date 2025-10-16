@@ -55,7 +55,8 @@ See aitab muuta programmi puhtamaks ja arusaadavamaks.
 def say_hello():
     print("Tere tulemast Pythonisse!")
 
-say_hello()
+say_hello()```
+
 
 ### Funktsioonid argumentidega
 | Toiming               | Kood                          | Selgitus                           |
