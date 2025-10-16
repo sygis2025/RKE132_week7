@@ -82,10 +82,12 @@ say_hello()
 ```python
 def add(a, b):
     return a + b
-```
-
+   
 result = add(5, 3)
 print(result)  # 8
+```
+
+
 
 
 ## 🧹 `.gitignore` ja `__pycache__`
