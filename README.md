@@ -38,6 +38,7 @@ Selles tunnis õpime, kuidas:
 import datetime
 now = datetime.datetime.now()
 print(now.strftime("%A, %d %B %Y"))
+```
 
 ## 🧩 Funktsioonid – `def`
 
@@ -51,8 +52,7 @@ See aitab muuta programmi puhtamaks ja arusaadavamaks.
 | **Kutsumine** | `say_hello()` | Käivitab funktsiooni. |
 
 🧩 **Näide:**
-```
-python
+```python
 def say_hello():
     print("Tere tulemast Pythonisse!")
 
@@ -82,6 +82,7 @@ say_hello()
 ```python
 def add(a, b):
     return a + b
+```
 
 result = add(5, 3)
 print(result)  # 8
